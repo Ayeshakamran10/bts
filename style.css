@@ -1,0 +1,261 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background:
+        radial-gradient(circle at top left, #f8edff, transparent 45%),
+        linear-gradient(135deg, #e8d5ff, #d8c0f5, #c5a6eb, #eadcff);
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #654580;
+    overflow-x: hidden;
+    padding: 25px 15px;
+}
+
+/* Main Container */
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    padding: 35px 25px;
+
+    background: rgba(255, 255, 255, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 15px 45px rgba(126, 87, 160, 0.15),
+        inset 0 0 15px rgba(255, 255, 255, 0.5);
+
+    z-index: 2;
+}
+
+/* Heading */
+
+h1 {
+    font-size: 29px;
+    margin-bottom: 12px;
+    color: #8055aa;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: #9776b6;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* Form and Result */
+
+.form-box,
+.result-box {
+    background: rgba(255, 255, 255, 0.55);
+    padding: 25px;
+    border-radius: 22px;
+    border: 1px solid rgba(255,255,255,0.8);
+}
+
+h2 {
+    margin-bottom: 22px;
+    color: #875eae;
+    font-size: 21px;
+}
+
+/* Input Form */
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 12px;
+}
+
+label {
+    font-weight: 500;
+    color: #795b96;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 1.5px solid #e3d0f4;
+    border-radius: 13px;
+    outline: none;
+
+    background: #fcf9ff;
+    color: #654580;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #ad83d3;
+    box-shadow: 0 0 12px rgba(173, 131, 211, 0.2);
+}
+
+/* Buttons */
+
+button {
+    margin-top: 15px;
+    padding: 14px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: linear-gradient(135deg, #c9a5eb, #a87bcf);
+    color: white;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+
+    box-shadow: 0 5px 15px rgba(150, 106, 191, 0.2);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #b98bdf, #9566c1);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(150, 106, 191, 0.3);
+}
+
+/* Birthday Result */
+
+.result-box {
+    display: none;
+}
+
+.cake {
+    font-size: 70px;
+    margin: 15px;
+    animation: bounce 1.5s infinite;
+}
+
+#age {
+    color: #9271ad;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.result-box h3 {
+    color: #956db7;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Birthday Quote */
+
+.quote {
+    background: #f5edff;
+    border-left: 4px solid #b48bd8;
+
+    padding: 20px;
+    border-radius: 12px;
+
+    line-height: 1.8;
+    font-size: 14px;
+    color: #74538f;
+}
+
+.signature {
+    margin-top: 20px;
+    color: #956db7;
+    font-weight: 600;
+}
+
+/* Back Button */
+
+.back {
+    background: linear-gradient(135deg, #e2cafa, #c6a5e6);
+    color: #654580;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #997db2;
+}
+
+/* Floating Purple Hearts */
+
+.hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    font-size: 20px;
+    animation: floatUp 7s linear infinite;
+    opacity: 0.65;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Cake Animation */
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 480px) {
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .form-box,
+    .result-box {
+        padding: 20px;
+    }
+}
